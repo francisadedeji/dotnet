@@ -1,0 +1,14 @@
+C:\Users\HP\OneDrive\Desktop\Dotnet\bin\Debug\net10.0\Dotnet.exe
+C:\Users\HP\OneDrive\Desktop\Dotnet\bin\Debug\net10.0\Dotnet.deps.json
+C:\Users\HP\OneDrive\Desktop\Dotnet\bin\Debug\net10.0\Dotnet.runtimeconfig.json
+C:\Users\HP\OneDrive\Desktop\Dotnet\bin\Debug\net10.0\Dotnet.dll
+C:\Users\HP\OneDrive\Desktop\Dotnet\bin\Debug\net10.0\Dotnet.pdb
+C:\Users\HP\OneDrive\Desktop\Dotnet\obj\Debug\net10.0\Dotnet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\OneDrive\Desktop\Dotnet\obj\Debug\net10.0\Dotnet.AssemblyInfoInputs.cache
+C:\Users\HP\OneDrive\Desktop\Dotnet\obj\Debug\net10.0\Dotnet.AssemblyInfo.cs
+C:\Users\HP\OneDrive\Desktop\Dotnet\obj\Debug\net10.0\Dotnet.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Desktop\Dotnet\obj\Debug\net10.0\Dotnet.dll
+C:\Users\HP\OneDrive\Desktop\Dotnet\obj\Debug\net10.0\refint\Dotnet.dll
+C:\Users\HP\OneDrive\Desktop\Dotnet\obj\Debug\net10.0\Dotnet.pdb
+C:\Users\HP\OneDrive\Desktop\Dotnet\obj\Debug\net10.0\Dotnet.genruntimeconfig.cache
+C:\Users\HP\OneDrive\Desktop\Dotnet\obj\Debug\net10.0\ref\Dotnet.dll
